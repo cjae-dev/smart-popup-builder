@@ -1,0 +1,230 @@
+.smart-popup-admin-wrap {
+    max-width: 1180px;
+    margin: 28px 24px;
+    font-family: Arial, sans-serif;
+}
+
+.smart-popup-admin-header {
+    background: linear-gradient(135deg, #1e1b4b, #312e81);
+    color: #ffffff;
+    padding: 34px;
+    border-radius: 22px;
+    margin-bottom: 24px;
+    box-shadow: 0 18px 45px rgba(49, 46, 129, 0.22);
+}
+
+.smart-popup-eyebrow {
+    display: inline-block;
+    background: rgba(129, 140, 248, 0.2);
+    color: #c7d2fe;
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.smart-popup-admin-header h1 {
+    color: #ffffff;
+    margin: 0 0 8px;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.smart-popup-admin-header p {
+    margin: 0;
+    color: #e0e7ff;
+    font-size: 15px;
+}
+
+.smart-popup-admin-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.smart-popup-panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    padding: 26px;
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+}
+
+.smart-popup-panel h2,
+.smart-popup-section-title {
+    margin: 0 0 22px;
+    font-size: 20px;
+    color: #111827;
+}
+
+.smart-popup-section-title {
+    margin-top: 24px;
+}
+
+.smart-popup-field {
+    margin-bottom: 18px;
+}
+
+.smart-popup-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #374151;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.smart-popup-field input[type="text"],
+.smart-popup-field input[type="number"],
+.smart-popup-field textarea,
+.smart-popup-field select {
+    width: 100%;
+    max-width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    font-size: 14px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.smart-popup-field textarea {
+    resize: vertical;
+}
+
+.smart-popup-field input:focus,
+.smart-popup-field textarea:focus,
+.smart-popup-field select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.16);
+    outline: none;
+}
+
+.smart-popup-field p {
+    margin: 8px 0 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.smart-popup-color-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.smart-popup-field input[type="color"] {
+    width: 100%;
+    height: 48px;
+    padding: 4px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.smart-popup-preview-card {
+    margin-top: 20px;
+    background: #f9fafb;
+    border: 1px dashed #d1d5db;
+    border-radius: 18px;
+    padding: 18px;
+}
+
+.smart-popup-preview-card > span {
+    display: block;
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #6b7280;
+}
+
+.smart-popup-preview {
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.14);
+}
+
+.smart-popup-preview-badge {
+    display: inline-block;
+    background: #eef2ff;
+    color: #4f46e5;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.smart-popup-preview h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+
+.smart-popup-preview p {
+    margin: 0 0 16px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.smart-popup-preview-input {
+    padding: 13px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    color: #9ca3af;
+    margin-bottom: 12px;
+    background: #ffffff;
+}
+
+.smart-popup-preview button {
+    width: 100%;
+    border: 0;
+    border-radius: 12px;
+    padding: 13px 14px;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.smart-popup-save-bar {
+    margin-top: 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+}
+
+.smart-popup-save-bar .button-primary {
+    background: #6366f1;
+    border-color: #6366f1;
+    border-radius: 12px;
+    padding: 8px 18px;
+    font-weight: 700;
+}
+
+.smart-popup-save-bar .button-primary:hover {
+    background: #4f46e5;
+    border-color: #4f46e5;
+}
+
+@media (max-width: 960px) {
+    .smart-popup-admin-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .smart-popup-admin-wrap {
+        margin: 18px 12px;
+    }
+
+    .smart-popup-admin-header {
+        padding: 24px;
+    }
+
+    .smart-popup-color-row {
+        grid-template-columns: 1fr;
+    }
+}
